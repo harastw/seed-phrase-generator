@@ -21,3 +21,6 @@ target_link_libraries(seed_phrase_generator PRIVATE ${SODIUM_LIBRARIES})
 
 add_executable(seedgen_example examples/seedgen_example.cpp)
 target_link_libraries(seedgen_example PRIVATE seed_phrase_generator)
+
+add_executable(run_tests tests/test.cpp)
+target_link_libraries(run_tests PRIVATE seed_phrase_generator)
